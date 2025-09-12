@@ -3,7 +3,7 @@ package FactoryMethodPattern;
  * Factory สำหรับสร้างอ็อบเจกต์ Shipment
  */
 public class ShipmentFactory {
-    public Shipment creteShipment(String type){
+    public Shipment createShipment(String type){
         if ("STANDARD".equalsIgnoreCase(type)) {
             return new StandardShipment();
         } else if("EXPRESS".equalsIgnoreCase(type)){
